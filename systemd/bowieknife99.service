@@ -1,0 +1,14 @@
+[Unit]
+Description=bowie knife99 Bounty Bot
+After=network.target
+
+[Service]
+WorkingDirectory=/home/pi/bowieknifebot
+ExecStart=/usr/bin/dotnet /home/pi/bowieknifebot/BowieKnife99BountyBot.dll
+Restart=always
+RestartSec=10
+User=pi
+Environment=BOWIE_BOT_TOKEN=your_token_here
+
+[Install]
+WantedBy=multi-user.target
